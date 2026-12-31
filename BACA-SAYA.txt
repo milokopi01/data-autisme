@@ -1,0 +1,34 @@
+DATA MURID AUTISME — BORANG WEB 3D v1
+=====================================
+
+FUNGSI
+- Guru isi Kod Sekolah dan Nama Sekolah dahulu.
+- Kemudian isi Nama Murid, No. KP dan No. Kad OKU.
+- Borang bermula dengan 3 ruangan murid.
+- Murid 1 wajib diisi. Murid 2 dan 3 boleh dikosongkan jika tiada.
+- Butang + Tambah Murid boleh digunakan tanpa had.
+- Satu baris data bagi setiap murid.
+- No. KP yang sudah ada tidak dimasukkan semula sebagai pendua.
+
+FAIL
+- index.html : borang web 3D untuk guru.
+- header.png : gambar kepala borang.
+- Code.gs    : bahagian simpan data dan backup kod.
+- BACA-SAYA.txt : panduan ini.
+
+CARA HIDUPKAN DATA
+1. Buka Apps Script dan buat projek baharu bernama Data Murid Autisme.
+2. Tampal keseluruhan Code.gs.
+3. Jalankan fungsi setup() sekali dan benarkan akses.
+4. Buka log pelaksanaan untuk mendapatkan link data.
+5. Deploy > New deployment > Web app.
+6. Execute as: Me. Who has access: Anyone. Tekan Deploy.
+7. Salin URL Web App dan tampal pada API_URL dalam index.html.
+8. Publish index.html dan header.png. Code.gs disimpan dalam repo sebagai backup.
+
+SEMAKAN
+- Buka link borang di telefon.
+- Isi kod sekolah, nama sekolah dan seorang murid ujian.
+- Tekan + Tambah Murid beberapa kali dan sahkan ruangan baharu muncul.
+- Hantar data ujian, kemudian semak link data.
+- Padam baris ujian selepas pengesahan.
